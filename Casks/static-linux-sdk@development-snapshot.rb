@@ -1,6 +1,6 @@
 cask "static-linux-sdk@development-snapshot" do
-  version "2026-11-30-a"
-  sha256 "eae5b1510aae1868adef323af0dbb66a0277dc91459597d8ffd07d795b658f02"
+  version "2026-12-01-a"
+  sha256 "adc1087ae3b9876cb93c0d3ef057b61307b76068203a0bfca89d77aad08a12c2"
 
   release_name="swift-DEVELOPMENT-SNAPSHOT-#{version}"
   artifactbundle_name="#{release_name}_static-linux-0.1.0.artifactbundle"
