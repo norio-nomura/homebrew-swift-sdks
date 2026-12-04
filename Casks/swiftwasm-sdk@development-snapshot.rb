@@ -1,6 +1,6 @@
 cask "swiftwasm-sdk@development-snapshot" do
-  version "2026-11-30-a"
-  sha256 "08a8826e8034d2652ce245a9bcc6e0803eb751412e49532e071ea7023df93742"
+  version "2026-12-01-a"
+  sha256 "3b59b921fe167d3233d266e7fcb432f46428a424f73997328a7cf1d227c187f8"
 
   release_name="swift-DEVELOPMENT-SNAPSHOT-#{version}"
   artifactbundle_name="#{release_name}_wasm.artifactbundle"
