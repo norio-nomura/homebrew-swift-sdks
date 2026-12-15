@@ -1,6 +1,6 @@
 cask "static-linux-sdk" do
-  version "6.4.3"
-  sha256 "529e6982974de78793c8348c1459105a772f54b464a51edf074e5b9c4bfe7c73"
+  version "6.4.4"
+  sha256 "3360d7f1266fa76c74dd5ab91faab000486d536b3fcebea7166e36580c398e2c"
 
   release_name="swift-#{version}-RELEASE"
   # TODO: Update the version number in the artifact bundle name when the version is updated.
