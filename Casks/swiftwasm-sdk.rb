@@ -1,6 +1,6 @@
 cask "swiftwasm-sdk" do
-  version "6.4.3"
-  sha256 "5f24408dc9737ce4cb23b7e3ed4306cabfa02cc02f22ab260b14579b955d4b12"
+  version "6.4.4"
+  sha256 "01e9c7af493f398d545050d5279901fff0fd9f3d0bd2fb345fd5ea862063a734"
 
   release_name="swift-#{version}-RELEASE"
   artifactbundle_name="#{release_name}_wasm.artifactbundle"
